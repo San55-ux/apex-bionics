@@ -1,0 +1,618 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Apex Bionics | Bipedal Humanoid Robotics & Medical Rehabilitation Devices</title>
+  <meta name="description" content="Pioneering dual-domain deep tech solutions in Humanoid Robotics and Bionic Rehabilitation Exoskeletons. Explore active balance platforms and neural intent-driven recovery suites.">
+  <!-- Fonts & Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ==========================================
+       Navigation Bar
+       ========================================== -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-brand">
+      <div class="brand-dot"></div>
+      APEX BIONICS
+    </div>
+    
+    <ul class="nav-links">
+      <li><a href="#hero" class="nav-link">Home</a></li>
+      <li><a href="#dashboard" class="nav-link">Diagnostics Hub</a></li>
+      <li><a href="#specs" class="nav-link">Product Specifications</a></li>
+      <li><a href="#features" class="nav-link">Core Technologies</a></li>
+    </ul>
+
+    <div class="nav-actions">
+      <a href="#dashboard" class="btn btn-secondary">Access Console</a>
+      <a href="#specs" class="btn btn-primary">Request Details</a>
+    </div>
+
+    <button class="menu-toggle" aria-label="Toggle Menu">
+      <i class="fa-solid fa-bars"></i>
+    </button>
+  </nav>
+
+  <!-- ==========================================
+       Hero Section: Balanced Dual Split
+       ========================================== -->
+  <section class="hero-container" id="hero">
+    
+    <!-- Left Column: Humanoid Robotics -->
+    <div class="hero-panel panel-robotics">
+      <div class="panel-grid"></div>
+      <div class="hero-panel-content">
+        <div class="panel-tag">
+          <span class="tag-pulse"></span>
+          ROBOTICS DIVISION
+        </div>
+        <h1>
+          <span>Bipedal Autonomous</span>
+          <span class="highlight">Humanoid Platforms</span>
+        </h1>
+        <p>
+          Developing the Apex-H1: the next generation of dynamic, self-balancing bipedal humanoids. Designed for complex physical labor, precision tool operation, and autonomous environmental navigation.
+        </p>
+        <div class="hero-panel-cta">
+          <a href="#dashboard" class="btn btn-robotics" onclick="document.getElementById('tab-robotics').click();">Operate Diagnostics</a>
+          <a href="#specs" class="btn btn-secondary">Technical Specs</a>
+        </div>
+      </div>
+      <div class="hero-image-wrapper">
+        <img src="assets/humanoid_robot.png" alt="Apex-H1 Humanoid Bipedal Robot Torso">
+      </div>
+    </div>
+
+    <!-- Center Separator Indicator (Equal visual weighting indicator) -->
+    <div class="hero-split-axis"></div>
+
+    <!-- Right Column: Rehabilitation Devices -->
+    <div class="hero-panel panel-rehab">
+      <div class="panel-grid"></div>
+      <div class="hero-panel-content">
+        <div class="panel-tag">
+          <span class="tag-pulse"></span>
+          REHABILITATION SYSTEMS
+        </div>
+        <h1>
+          <span>Neural Intent-Driven</span>
+          <span class="highlight">Rehab Exoskeletons</span>
+        </h1>
+        <p>
+          Pioneering the Apex-R1: active gait rehabilitation braces featuring high-fidelity EMG muscle-read sensors and predictive bionic power assistance to accelerate patient neuro-recovery.
+        </p>
+        <div class="hero-panel-cta">
+          <a href="#dashboard" class="btn btn-rehab" onclick="document.getElementById('tab-rehab').click();">Monitor Patient</a>
+          <a href="#specs" class="btn btn-secondary">Clinical Specs</a>
+        </div>
+      </div>
+      <div class="hero-image-wrapper">
+        <img src="assets/rehab_exoskeleton.png" alt="Neuralign Rehabilitation Leg Exoskeleton">
+      </div>
+    </div>
+
+  </section>
+
+  <!-- ==========================================
+       The White Bionic Dashboard Section
+       ========================================== -->
+  <section class="section section-alt" id="dashboard">
+    <div class="section-header">
+      <span class="section-subtitle">Real-time telemetry control center</span>
+      <h2 class="section-title">Deep-Tech Operations Dashboard</h2>
+      <p class="section-desc">
+        A clean, clinical dashboard visualizing data streams from active test runs. Toggle below to analyze either the bipedal balance controllers or active patient rehabilitation logs.
+      </p>
+    </div>
+
+    <!-- Premium Dashboard Grid -->
+    <div class="dashboard-wrapper">
+      
+      <!-- Dashboard Sidebar -->
+      <aside class="db-sidebar">
+        <div>
+          <div class="db-brand">
+            <i class="fa-solid fa-cube text-primary"></i>
+            APEX CONTROL OS
+          </div>
+          <div class="db-menu">
+            <span class="db-menu-label">Active Modules</span>
+            
+            <button class="db-menu-item active tab-robotics" id="tab-robotics">
+              <i class="fa-solid fa-robot"></i>
+              Humanoid Diagnostics
+            </button>
+            
+            <button class="db-menu-item tab-rehab" id="tab-rehab">
+              <i class="fa-solid fa-heart-pulse"></i>
+              Rehabilitation Suite
+            </button>
+          </div>
+        </div>
+
+        <!-- Connection Widget -->
+        <div class="db-status-widget">
+          <div class="db-status-title">System Connectivity</div>
+          <div class="db-status-row">
+            <span class="db-status-label">Network link:</span>
+            <span class="db-status-value">
+              <span class="status-indicator pulse"></span>
+              Secured
+            </span>
+          </div>
+          <div class="db-status-row">
+            <span class="db-status-label">Signal Ping:</span>
+            <span class="db-status-value">12 ms</span>
+          </div>
+        </div>
+      </aside>
+
+      <!-- Dashboard Main Body -->
+      <div class="db-body">
+        
+        <!-- Header -->
+        <header class="db-header">
+          <div class="db-title-area">
+            <h3 id="db-active-title">Apex-H1 Humanoid Diagnostics</h3>
+            <p id="db-active-desc">Sub-system sensor arrays, joint thermal telemetry, and spatial stabilization loops.</p>
+          </div>
+          <div class="db-badge" id="db-connection-status">
+            CONNECTED (APEX_H1_ACTIVE)
+          </div>
+        </header>
+
+        <!-- Content Workspace -->
+        <div class="db-content">
+          
+          <!-- Column 1: Live Telemetry Graph -->
+          <div class="db-card">
+            <div class="db-card-header">
+              <h4 class="db-card-title" id="widget-left-title">APEX-H1 KINETIC POWER PROFILE</h4>
+              <span class="db-card-subtitle">LIVE FREQUENCY STREAM</span>
+            </div>
+            
+            <!-- Custom SVG Telemetry Chart with drop-shadow glow filters -->
+            <div class="chart-container">
+              <svg class="chart-svg" viewBox="0 0 800 200" preserveAspectRatio="none">
+                <defs>
+                  <!-- Custom visual glows -->
+                  <filter id="glow-robotics" x="-10%" y="-10%" width="120%" height="120%">
+                    <feDropShadow dx="0" dy="6" stdDeviation="6" flood-color="#2563eb" flood-opacity="0.4"/>
+                  </filter>
+                  <filter id="glow-rehab" x="-10%" y="-10%" width="120%" height="120%">
+                    <feDropShadow dx="0" dy="6" stdDeviation="6" flood-color="#0d9488" flood-opacity="0.4"/>
+                  </filter>
+
+                  <linearGradient id="gradient-robotics" x1="0%" y1="0%" x2="0%" y2="100%">
+                    <stop offset="0%" stop-color="var(--color-robotics)" stop-opacity="0.25"></stop>
+                    <stop offset="100%" stop-color="var(--color-robotics)" stop-opacity="0.00"></stop>
+                  </linearGradient>
+                  <linearGradient id="gradient-rehab" x1="0%" y1="0%" x2="0%" y2="100%">
+                    <stop offset="0%" stop-color="var(--color-rehab)" stop-opacity="0.25"></stop>
+                    <stop offset="100%" stop-color="var(--color-rehab)" stop-opacity="0.00"></stop>
+                  </linearGradient>
+                </defs>
+                
+                <!-- Grid Lines -->
+                <line x1="0" y1="50" x2="800" y2="50" class="chart-grid-line" />
+                <line x1="0" y1="100" x2="800" y2="100" class="chart-grid-line" />
+                <line x1="0" y1="150" x2="800" y2="150" class="chart-grid-line" />
+                
+                <!-- Active Chart Curves -->
+                <path id="telemetry-fill-path" class="chart-area-robotics" d="M 0 200 Z" />
+                <path id="telemetry-path" class="chart-line-robotics" style="filter: url(#glow-robotics);" d="M 0 100 L 800 100" />
+              </svg>
+            </div>
+          </div>
+
+          <!-- Column 2: Status Panels -->
+          <div class="db-card db-card-metrics">
+            <div class="db-card-header">
+              <h4 class="db-card-title" id="widget-right-title">ACTUATOR SYSTEM NODES</h4>
+              <span class="db-card-subtitle">BUS STATE</span>
+            </div>
+            
+            <!-- Nodes grid -->
+            <div class="node-tracker">
+              <div class="node-box active" id="node-b-1">
+                <div class="node-label" id="node-l-1">GYRO</div>
+                <div class="node-status"><span class="node-active-dot"></span><b id="node-v-1">OK</b></div>
+              </div>
+              <div class="node-box active" id="node-b-2">
+                <div class="node-label" id="node-l-2">CORE</div>
+                <div class="node-status"><span class="node-active-dot"></span><b id="node-v-2">READY</b></div>
+              </div>
+              <div class="node-box active" id="node-b-3">
+                <div class="node-label" id="node-l-3">ANTERIOR</div>
+                <div class="node-status"><span class="node-active-dot"></span><b id="node-v-3">OK</b></div>
+              </div>
+              <div class="node-box active" id="node-b-4">
+                <div class="node-label" id="node-l-4">OPTICS</div>
+                <div class="node-status"><span class="node-active-dot"></span><b id="node-v-4">ONLINE</b></div>
+              </div>
+            </div>
+
+            <div class="widget-grid-2">
+              <div class="widget-mini-card">
+                <div class="mini-card-main">
+                  <span class="mini-card-label" id="metric-label-1">CORE BATTERY</span>
+                  <span class="mini-card-value" id="metric-val-1">98.2%</span>
+                </div>
+                <div class="mini-card-progress">
+                  <div class="mini-card-progress-bar" id="metric-bar-1" style="width: 98.2%;"></div>
+                </div>
+                <span class="mini-card-footer positive" id="metric-foot-1">Discharging @ 14.8A</span>
+              </div>
+              
+              <div class="widget-mini-card">
+                <div class="mini-card-main">
+                  <span class="mini-card-label" id="metric-label-2">SYSTEM TORQUE</span>
+                  <span class="mini-card-value" id="metric-val-2">142 Nm</span>
+                </div>
+                <div class="mini-card-progress">
+                  <div class="mini-card-progress-bar" id="metric-bar-2" style="width: 44%;"></div>
+                </div>
+                <span class="mini-card-footer neutral" id="metric-foot-2">Safety Margin: 34%</span>
+              </div>
+
+              <div class="widget-mini-card">
+                <div class="mini-card-main">
+                  <span class="mini-card-label" id="metric-label-3">STABILIZER RATIO</span>
+                  <span class="mini-card-value" id="metric-val-3">99.4%</span>
+                </div>
+                <div class="mini-card-progress">
+                  <div class="mini-card-progress-bar" id="metric-bar-3" style="width: 99.4%;"></div>
+                </div>
+                <span class="mini-card-footer positive" id="metric-foot-3">Pitch/Roll Sync: 99.4%</span>
+              </div>
+              
+              <div class="widget-mini-card">
+                <div class="mini-card-main">
+                  <span class="mini-card-label" id="metric-label-4">THERMAL LOAD</span>
+                  <span class="mini-card-value" id="metric-val-4">39.2°C</span>
+                </div>
+                <div class="mini-card-progress">
+                  <div class="mini-card-progress-bar" id="metric-bar-4" style="width: 39%;"></div>
+                </div>
+                <span class="mini-card-footer positive" id="metric-foot-4">Peak Joint Temp: 42°C</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Column 3: Interactive Diagnostics Control Panel (sliders + switches to adjust simulated values) -->
+          <div class="db-card db-controls-card">
+            <div class="db-card-header">
+              <h4 class="db-card-title">CALIBRATION & GAIN CONTROLS</h4>
+              <span class="db-card-subtitle">MANUAL OVERRIDES</span>
+            </div>
+            
+            <div class="db-controls-grid">
+              <div class="db-control-slider-group">
+                <div class="slider-label-row">
+                  <span class="slider-label" id="slider-1-label">System Torque Scale</span>
+                  <span class="slider-value" id="slider-1-val">70%</span>
+                </div>
+                <input type="range" min="10" max="100" value="70" class="db-slider" id="db-slider-torque">
+              </div>
+
+              <div class="db-control-slider-group">
+                <div class="slider-label-row">
+                  <span class="slider-label" id="slider-2-label">Telemetry Sampling Rate</span>
+                  <span class="slider-value" id="slider-2-val">1000 Hz</span>
+                </div>
+                <input type="range" min="100" max="2000" step="50" value="1000" class="db-slider" id="db-slider-freq">
+              </div>
+
+              <div class="db-control-toggle-group">
+                <span class="toggle-label" id="toggle-override-label">Hydraulic Assist Override</span>
+                <label class="db-switch">
+                  <input type="checkbox" id="db-toggle-assist" checked>
+                  <span class="db-switch-slider"></span>
+                </label>
+              </div>
+            </div>
+          </div>
+
+          <!-- Bottom Panel: Console Output log -->
+          <div class="db-card db-console-card">
+            <div class="console-terminal-header">
+              <div class="terminal-dots">
+                <span class="dot red"></span>
+                <span class="dot yellow"></span>
+                <span class="dot green"></span>
+              </div>
+              <div class="terminal-title">system_diagnostics_daemon.sh</div>
+              <div class="terminal-lang">bash</div>
+            </div>
+            
+            <div class="console-output" id="console-output">
+              <!-- JS dynamically appends lines here -->
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- ==========================================
+       Interactive Hotspots Spec Section
+       ========================================== -->
+  <section class="section" id="specs">
+    <div class="section-header">
+      <span class="section-subtitle">Deep dive mechanical engineering</span>
+      <h2 class="section-title">Interactive Component Specifications</h2>
+      <p class="section-desc">
+        Click on the glowing interactive hotspots positioned across both platforms to view detailed specs, actuators metrics, and material details for both robotics domains.
+      </p>
+    </div>
+
+    <div class="specs-grid">
+      
+      <!-- Robotics Specs (Equal Weight left) -->
+      <div class="spec-column spec-col-robotics">
+        <div class="spec-column-header">
+          <div class="spec-column-title">
+            <h3>Apex-H1 Humanoid</h3>
+            <p>Autonomous Mobile Robot Architecture</p>
+          </div>
+          <div class="spec-icon-badge">
+            <i class="fa-solid fa-robot"></i>
+          </div>
+        </div>
+
+        <!-- Hotspot Image Box -->
+        <div class="interactive-viewer-box">
+          <img src="assets/humanoid_robot.png" alt="Apex-H1 Humanoid Viewer" class="viewer-image">
+          
+          <!-- Hotspots -->
+          <div class="hotspot active" id="hotspot-cpu">
+            <div class="hotspot-ring"></div>
+            <div class="hotspot-center"></div>
+          </div>
+          
+          <div class="hotspot" id="hotspot-joint">
+            <div class="hotspot-ring"></div>
+            <div class="hotspot-center"></div>
+          </div>
+
+          <div class="hotspot" id="hotspot-gyro">
+            <div class="hotspot-ring"></div>
+            <div class="hotspot-center"></div>
+          </div>
+
+          <div class="hotspot" id="hotspot-hand">
+            <div class="hotspot-ring"></div>
+            <div class="hotspot-center"></div>
+          </div>
+        </div>
+
+        <!-- Info Panel Output -->
+        <div class="spec-detail-panel">
+          <div class="spec-detail-title" id="spec-title-robotics">NEUROLINK COGNITIVE CORE</div>
+          <div class="spec-detail-body" id="spec-desc-robotics">
+            Equipped with dual neuromorphic processors mimicking biological synaptic pathways. Processes spatial navigation grids, visual SLAM, and predictive motor balancing at 2.4 tera-flops with sub-5ms latency.
+          </div>
+        </div>
+      </div>
+
+      <!-- Rehabilitation Specs (Equal Weight right) -->
+      <div class="spec-column spec-col-rehab">
+        <div class="spec-column-header">
+          <div class="spec-column-title">
+            <h3>Apex-R1 Exoskeleton</h3>
+            <p>Intelligent Gait Rehabilitation Orthosis</p>
+          </div>
+          <div class="spec-icon-badge">
+            <i class="fa-solid fa-heart-pulse"></i>
+          </div>
+        </div>
+
+        <!-- Hotspot Image Box -->
+        <div class="interactive-viewer-box">
+          <img src="assets/rehab_exoskeleton.png" alt="Apex-R1 Exoskeleton Viewer" class="viewer-image">
+          
+          <!-- Hotspots -->
+          <div class="hotspot active" id="hotspot-emg">
+            <div class="hotspot-ring"></div>
+            <div class="hotspot-center"></div>
+          </div>
+          
+          <div class="hotspot" id="hotspot-actuator">
+            <div class="hotspot-ring"></div>
+            <div class="hotspot-center"></div>
+          </div>
+
+          <div class="hotspot" id="hotspot-chassis">
+            <div class="hotspot-ring"></div>
+            <div class="hotspot-center"></div>
+          </div>
+
+          <div class="hotspot" id="hotspot-safety">
+            <div class="hotspot-ring"></div>
+            <div class="hotspot-center"></div>
+          </div>
+        </div>
+
+        <!-- Info Panel Output -->
+        <div class="spec-detail-panel">
+          <div class="spec-detail-title" id="spec-title-rehab">NEURAL EMG RECEPTOR BAND</div>
+          <div class="spec-detail-body" id="spec-desc-rehab">
+            Dry-electrode electromyography sensor array that wraps around the user's thigh. Captures micro-volt muscle activation signals, decoding gait intent in 8ms to control assist-drive bionics.
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ==========================================
+       Technology Integration & Grid Section
+       ========================================== -->
+  <section class="section section-alt" id="features">
+    <div class="section-header">
+      <span class="section-subtitle">Synergistic engineering</span>
+      <h2 class="section-title">Engineering Core Pillars</h2>
+      <p class="section-desc">
+        Our technology platform overlaps significantly in core mechatronics. The advancements in humanoid dynamic balance feed directly into active gait rehab stabilizers, and vice versa.
+      </p>
+    </div>
+
+    <div class="features-grid">
+      
+      <!-- Card 1: Robotics focus -->
+      <div class="feature-card f-robotics">
+        <div class="feature-image-wrapper">
+          <img src="assets/actuator_joint.png" alt="High-Torque Joint Actuator mechatronics">
+        </div>
+        <div class="feature-icon-wrapper">
+          <i class="fa-solid fa-dharmachakra"></i>
+        </div>
+        <h4 class="feature-title">High-Torque Joint Actuation</h4>
+        <p class="feature-text">
+          Custom engineered brushless motor systems using cobalt-alloy rotors and integrated strain-wave gear boxes. Yields industry-leading torque-to-weight ratios for natural leg motion.
+        </p>
+      </div>
+
+      <!-- Card 2: Rehab focus -->
+      <div class="feature-card f-rehab">
+        <div class="feature-image-wrapper">
+          <img src="assets/emg_sensor_band.png" alt="EMG Bio-Signal Sensors Band">
+        </div>
+        <div class="feature-icon-wrapper">
+          <i class="fa-solid fa-wave-square"></i>
+        </div>
+        <h4 class="feature-title">Bio-Signal EMG Decoding</h4>
+        <p class="feature-text">
+          Proprietary filtering circuitry that extracts raw surface electromyography signals from heavy electrical noise. Decodes micro-movements to trigger exoskeleton assist cycles instantly.
+        </p>
+      </div>
+
+      <!-- Card 3: Combined platform tech -->
+      <div class="feature-card f-shared">
+        <div class="feature-image-wrapper">
+          <img src="assets/gait_analysis.png" alt="Bionic Gait analytics wireframe diagram">
+        </div>
+        <div class="feature-icon-wrapper">
+          <i class="fa-solid fa-code-fork"></i>
+        </div>
+        <h4 class="feature-title">Predictive Gait Control Loops</h4>
+        <p class="feature-text">
+          Shared control algorithms combining kinematics calculations and neural networks. Pre-calculates target joint angles, adjusting resistance actively depending on slope or surface friction.
+        </p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ==========================================
+       Comparison Matrix (Showing balanced overlapping platforms)
+       ========================================== -->
+  <section class="section">
+    <div class="section-header">
+      <span class="section-subtitle">Mechatronic mapping</span>
+      <h2 class="section-title">Divergence & Convergence Matrix</h2>
+      <p class="section-desc">
+        A structured breakdown of where our humanoid robotics division and rehabilitation engineering division share tech patents versus their specialized applications.
+      </p>
+    </div>
+
+    <div class="comparison-box">
+      <table class="comparison-table">
+        <thead>
+          <tr>
+            <th>Technology Spec</th>
+            <th>Humanoid Robotics (ARES)</th>
+            <th>Rehab Devices (Neuralign)</th>
+            <th>Overlapping Platform Synergy</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Dynamic Balance Control</strong></td>
+            <td>Full autonomous 3D bipedal stability running at 2000Hz.</td>
+            <td>Adaptive user balance alignment assisting human gait center-of-mass.</td>
+            <td><span class="comp-bullet shared"></span> Shared inertial fusion algorithm.</td>
+          </tr>
+          <tr>
+            <td><strong>Mechatronic Joint Drive</strong></td>
+            <td>Hermetically sealed high-velocity strain-wave gear motors.</td>
+            <td>Whisper-quiet brushless direct-drives optimized for low speed and high torque.</td>
+            <td><span class="comp-bullet shared"></span> Unified carbon joint casing layouts.</td>
+          </tr>
+          <tr>
+            <td><strong>Sensor Architecture</strong></td>
+            <td>LIDAR scanners, dual stereo vision, and tactile fingertips.</td>
+            <td>Non-invasive dry EMG sensor straps, structural knee strain gauges.</td>
+            <td><span class="comp-bullet shared"></span> Shared CAN-bus telemetry interface protocol.</td>
+          </tr>
+          <tr>
+            <td><strong>Control Autonomy</strong></td>
+            <td>Fully autonomous pathfinding, task execution, and self-charging.</td>
+            <td>Shared patient-physician control loops, adaptive training mode.</td>
+            <td><span class="comp-bullet shared"></span> Same bionic neural net training patterns.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       Footer
+       ========================================== -->
+  <footer class="footer">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="footer-brand-title">
+          <div class="brand-dot"></div>
+          APEX BIONICS
+        </div>
+        <p class="footer-desc">
+          Pioneering dual-domain bipedal mechatronics, bridging autonomous robotics with life-changing medical rehabilitation technology.
+        </p>
+      </div>
+
+      <div>
+        <h4 class="footer-links-title">Divisions</h4>
+        <ul class="footer-links">
+          <li><a href="details.html#robotics" class="footer-link">Humanoid Robotics</a></li>
+          <li><a href="details.html#rehab" class="footer-link">Rehab Exoskeletons</a></li>
+          <li><a href="details.html#research" class="footer-link">Research & Patents</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4 class="footer-links-title">Technology</h4>
+        <ul class="footer-links">
+          <li><a href="details.html#diagnostics" class="footer-link">Diagnostics OS</a></li>
+          <li><a href="details.html#configs" class="footer-link">Component Configs</a></li>
+          <li><a href="details.html#sensors" class="footer-link">Sensor Interfaces</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4 class="footer-links-title">Corporate</h4>
+        <ul class="footer-links">
+          <li><a href="details.html#clinical" class="footer-link">Clinical Research</a></li>
+          <li><a href="details.html#academic" class="footer-link">Academics Partnering</a></li>
+          <li><a href="details.html#contact" class="footer-link">Inquiries & Contact</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>&copy; 2026 Apex Bionics Technologies Inc. All rights reserved.</p>
+      <p>Security ISO 13485 (Medical Devices) & ISO/TC 299 (Robotics) certified.</p>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
